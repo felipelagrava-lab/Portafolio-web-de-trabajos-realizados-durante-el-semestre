@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manipulando el DOM - José Antonio Toledo</title>
+  <link rel="stylesheet" href="../../../assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../assets/css/estilos.css">
+</head>
+<body>
+  <nav class="navbar barra">
+    <div class="container">
+      <a class="navbar-brand" href="../../index.html">← Volver a mi portafolio</a>
+      <span class="text-white small">José Antonio Toledo Severiche</span>
+    </div>
+  </nav>
+  <header class="portada">
+    <div class="container">
+      <span class="badge bg-light text-dark mb-2">Unidad 4 · JavaScript y DOM (Trabajo en pareja)</span>
+      <h1 class="display-6 fw-bold">Manipulando el DOM</h1>
+    </div>
+  </header>
+  <main class="container py-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <span class="badge bg-primary mb-2">Trabajo en pareja · José Antonio Toledo &amp; Felipe Lagrava</span>
+          <h2 class="h4">Creación y modificación dinámica de nodos</h2>
+          <p>Aplicación interactiva que agrega y elimina elementos en tiempo real manipulando el árbol DOM con JavaScript.</p>
+          <div class="input-group mb-3 mt-3">
+            <input id="nuevoItem" type="text" class="form-control" placeholder="Escribe una tarea...">
+            <button class="btn btn-dark" onclick="const v=document.getElementById('nuevoItem').value; if(v){const li=document.createElement('li'); li.className='list-group-item'; li.textContent=v; document.getElementById('listaDom').appendChild(li); document.getElementById('nuevoItem').value='';}">Agregar al DOM</button>
+          </div>
+          <ul id="listaDom" class="list-group">
+            <li class="list-group-item">Nodo inicial renderizado desde JavaScript</li>
+          </ul>
+        </div>
+      </div>
+  </main>
+  <footer class="py-3 text-center">
+    <small>José Antonio Toledo Severiche · Estudiante 2 · Programación Web I · UNIVALLE</small>
+  </footer>
+  <script src="../../../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
