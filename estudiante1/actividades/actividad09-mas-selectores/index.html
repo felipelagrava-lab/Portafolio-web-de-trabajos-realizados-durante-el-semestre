@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo de los Motores V12</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f9; color: #333; }
+        header { background: #111; color: #fff; padding: 20px; text-align: center; border-radius: 8px; }
+        .container { margin-top: 20px; }
+        .v12-card { background: #fff; padding: 15px; margin-bottom: 10px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .highlight { border-left: 5px solid #d9534f; background-color: #f9f2f2; }
+        button { padding: 10px 15px; background: #0275d8; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #025aa5; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="titulo-principal">Ingeniería y Potencia: Motores V12</h1>
+        <p class="descripcion">Descubre la cúspide de la combustión interna.</p>
+    </header>
+
+    <div class="container">
+        <section class="v12-card">
+            <h3>Ferrari 812 Superfast</h3>
+            <p class="detalles">Motor V12 atmosférico de 6.5 litros que entrega 800 caballos de fuerza.</p>
+        </section>
+
+        <section class="v12-card">
+            <h3>Lamborghini Aventador</h3>
+            <p class="detalles">Icónico bloque V12 con un sonido inconfundible y tracción integral.</p>
+        </section>
+
+        <section class="v12-card">
+            <h3>Aston Martin Valkyrie</h3>
+            <p class="detalles">Desarrollado con Cosworth, un V12 híbrido de altas revoluciones inspirado en la Fórmula 1.</p>
+        </section>
+
+        <div class="v12-card">
+            <h3>Selecciona tu configuración favorita:</h3>
+            <label><input type="radio" name="preferencia" value="Atmosferico"> Atmosférico</label>
+            <label><input type="radio" name="preferencia" value="Turbo/Hibrido"> Turbo / Híbrido</label>
+            <br><br>
+            <button id="btn-probar">Probar Selectores DOM</button>
+            <p id="resultado"></p>
+        </div>
+    </div>
+
+    <!-- Enlace al archivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
