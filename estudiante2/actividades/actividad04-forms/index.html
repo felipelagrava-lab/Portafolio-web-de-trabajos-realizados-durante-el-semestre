@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Práctica de Formularios - José Antonio Toledo</title>
+  <link rel="stylesheet" href="../../../assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../assets/css/estilos.css">
+</head>
+<body>
+  <nav class="navbar barra">
+    <div class="container">
+      <a class="navbar-brand" href="../../index.html">← Volver a mi portafolio</a>
+      <span class="text-white small">José Antonio Toledo Severiche</span>
+    </div>
+  </nav>
+  <header class="portada">
+    <div class="container">
+      <span class="badge bg-light text-dark mb-2">Unidad 2 · HTML y CSS</span>
+      <h1 class="display-6 fw-bold">Práctica de Formularios</h1>
+    </div>
+  </header>
+  <main class="container py-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h2 class="h4">Formulario de Registro Académico</h2>
+          <form onsubmit="event.preventDefault(); alert('Formulario validado correctamente por José Antonio Toledo.');" class="row g-3 mt-1">
+            <div class="col-md-6">
+              <label class="form-label">Nombre completo</label>
+              <input type="text" class="form-control" value="José Antonio Toledo Severiche" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Correo institucional</label>
+              <input type="email" class="form-control" placeholder="estudiante@univalle.edu" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Sede</label>
+              <select class="form-select"><option>Santa Cruz</option><option>Cochabamba</option><option>La Paz</option></select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Modalidad</label>
+              <select class="form-select"><option>Presencial</option><option>Semipresencial</option></select>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-dark">Probar envío</button>
+            </div>
+          </form>
+        </div>
+      </div>
+  </main>
+  <footer class="py-3 text-center">
+    <small>José Antonio Toledo Severiche · Estudiante 2 · Programación Web I · UNIVALLE</small>
+  </footer>
+  <script src="../../../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

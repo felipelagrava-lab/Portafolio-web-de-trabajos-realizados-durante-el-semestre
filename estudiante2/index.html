@@ -3,13 +3,254 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>José Antonio Toledo - Portafolio</title>
+  <title>José Antonio Toledo Severiche - Portafolio</title>
   <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="../assets/css/estilos.css">
 </head>
 <body>
-  <!-- José Antonio: reemplaza este archivo con tu página (rama feat/estudiante2) -->
-  <nav class="navbar barra"><div class="container"><a class="navbar-brand" href="../index.html">Programación Web I</a></div></nav>
-  <main class="container py-5"><h1>José Antonio Toledo</h1><p>Página en construcción.</p></main>
+  <nav class="navbar barra">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">Programación Web I · Estudiante 2</a>
+      <a class="nav-link" href="../index.html">Volver al inicio</a>
+    </div>
+  </nav>
+
+  <header class="portada">
+    <div class="container">
+      <span class="badge bg-light text-dark mb-2">Ingeniería de Sistemas · UNIVALLE</span>
+      <h1 class="display-6 fw-bold">José Antonio Toledo Severiche</h1>
+      <p class="mb-3">Portafolio individual de prácticas y proyectos desarrollados durante el semestre en Programación Web I.</p>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="badge bg-dark">14 Actividades entregadas</span>
+        <span class="badge bg-secondary">4 Unidades temáticas</span>
+        <span class="badge bg-primary">2 Proyectos colaborativos</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <div class="d-flex flex-wrap gap-2 mb-3">
+      <button class="btn btn-outline-primary boton-filtro active" data-filtro="todas">Todas (14)</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u2">U2 HTML y CSS</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u3">U3 Semántica y Bootstrap</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u4">U4 JavaScript</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u5">U5 Control de versiones</button>
+    </div>
+
+    <input id="buscador" type="search" class="form-control mb-4" placeholder="Filtrar mis actividades por nombre o tema...">
+
+    <div id="contenedor-tarjetas" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <!-- UNIDAD 2 -->
+      <div class="col tarjeta-actividad" data-unidad="u2">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad01-html-practica1/img/captura.png" class="card-img-top" alt="Captura de HTML práctica 1">
+          <div class="card-body">
+            <span class="badge badge-unidad">U2 HTML y CSS</span>
+            <h5 class="card-title mt-2">HTML práctica 1</h5>
+            <p class="card-text">Estructuración inicial de documentos web aplicando encabezados, párrafos, listas y enlaces en HTML5.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad01-html-practica1/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u2">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad02-auditoria-html/img/captura.png" class="card-img-top" alt="Captura de Auditoría HTML">
+          <div class="card-body">
+            <span class="badge badge-unidad">U2 HTML y CSS</span>
+            <h5 class="card-title mt-2">Auditoría HTML</h5>
+            <p class="card-text">Diagnóstico y depuración de etiquetas mal cerradas, atributos inválidos y jerarquía de código HTML.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad02-auditoria-html/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u2">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad03-css-externo/img/captura.png" class="card-img-top" alt="Captura de CSS externo">
+          <div class="card-body">
+            <span class="badge badge-unidad">U2 HTML y CSS</span>
+            <h5 class="card-title mt-2">CSS con archivo externo y más reglas</h5>
+            <p class="card-text">Separación de presentación y estructura mediante hojas de estilo externas, clases, IDs y modelo de caja.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad03-css-externo/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u2">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad04-forms/img/captura.png" class="card-img-top" alt="Captura de Formularios HTML">
+          <div class="card-body">
+            <span class="badge badge-unidad">U2 HTML y CSS</span>
+            <h5 class="card-title mt-2">Práctica de formularios</h5>
+            <p class="card-text">Diseño de formularios interactivos con validación nativa, campos de texto, selección y botones de envío.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad04-forms/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIDAD 3 -->
+      <div class="col tarjeta-actividad" data-unidad="u3">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad05-etiquetas-semanticas/img/captura.png" class="card-img-top" alt="Captura de Etiquetas semánticas">
+          <div class="card-body">
+            <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+            <h5 class="card-title mt-2">Etiquetas semánticas</h5>
+            <p class="card-text">Maquetación accesible organizada con contenedores semánticos: header, nav, main, section, article y footer.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad05-etiquetas-semanticas/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u3">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad06-bootstrap1/img/captura.png" class="card-img-top" alt="Captura de Bootstrap 1">
+          <div class="card-body">
+            <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+            <h5 class="card-title mt-2">Bootstrap 1</h5>
+            <p class="card-text">Implementación del sistema de grillas responsivas (containers, rows y cols) y utilidades de espaciado.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad06-bootstrap1/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u3">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad07-bootstrap-examples/img/captura.png" class="card-img-top" alt="Captura de Bootstrap examples">
+          <div class="card-body">
+            <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+            <h5 class="card-title mt-2">Bootstrap examples</h5>
+            <p class="card-text">Adaptación de componentes preconstruidos como barras de navegación, tarjetas, botones y alertas.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad07-bootstrap-examples/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u3">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad08-bootstrap-local/img/captura.png" class="card-img-top" alt="Captura de Bootstrap en local">
+          <div class="card-body">
+            <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+            <h5 class="card-title mt-2">Bootstrap en local</h5>
+            <p class="card-text">Integración offline de los archivos compilados CSS y JS de Bootstrap sin depender de enlaces externos CDN.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad08-bootstrap-local/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIDAD 4 -->
+      <div class="col tarjeta-actividad" data-unidad="u4">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad09-mas-selectores/img/captura.png" class="card-img-top" alt="Captura de Más selectores">
+          <div class="card-body">
+            <span class="badge badge-unidad">U4 JavaScript</span>
+            <h5 class="card-title mt-2">Más selectores</h5>
+            <p class="card-text">Uso de selectores avanzados, combinadores y pseudoclases para apuntar con precisión a elementos del documento.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad09-mas-selectores/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u4">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad10-manipulando-dom/img/captura.png" class="card-img-top" alt="Captura de Manipulando el DOM">
+          <div class="card-body">
+            <span class="badge badge-unidad">U4 JavaScript</span>
+            <span class="badge bg-primary ms-1">Trabajo en pareja</span>
+            <h5 class="card-title mt-2">Manipulando el DOM</h5>
+            <p class="card-text">Modificación dinámica de nodos, estilos y eventos con JavaScript. Desarrollado en pareja junto a Felipe Lagrava.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad10-manipulando-dom/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIDAD 5 -->
+      <div class="col tarjeta-actividad" data-unidad="u5">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad11-repositorio-github/img/captura.png" class="card-img-top" alt="Captura de Repositorio en GitHub">
+          <div class="card-body">
+            <span class="badge badge-unidad">U5 Control de versiones</span>
+            <h5 class="card-title mt-2">Repositorio en GitHub</h5>
+            <p class="card-text">Inicialización de repositorios remotos, vinculación local y publicación inicial de código en GitHub.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad11-repositorio-github/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u5">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad12-control-versiones/img/captura.png" class="card-img-top" alt="Captura de Control de versiones">
+          <div class="card-body">
+            <span class="badge badge-unidad">U5 Control de versiones</span>
+            <h5 class="card-title mt-2">Sistemas de control de versiones</h5>
+            <p class="card-text">Gestión de historial con commits atómicos, creación de ramas y resolución de cambios mediante Git.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad12-control-versiones/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u5">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad13-netacad-final/img/captura.png" class="card-img-top" alt="Captura de Netacad final">
+          <div class="card-body">
+            <span class="badge badge-unidad">U5 Control de versiones</span>
+            <h5 class="card-title mt-2">Netacad final</h5>
+            <p class="card-text">Certificación y evidencia de culminación del módulo formativo en Cisco Networking Academy.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad13-netacad-final/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col tarjeta-actividad" data-unidad="u5">
+        <div class="card h-100 shadow-sm">
+          <img src="./actividades/actividad14-trabajo-colaborativo/img/captura.png" class="card-img-top" alt="Captura de Trabajo colaborativo">
+          <div class="card-body">
+            <span class="badge badge-unidad">U5 Control de versiones</span>
+            <span class="badge bg-primary ms-1">Trabajo en pareja</span>
+            <h5 class="card-title mt-2">Trabajo colaborativo</h5>
+            <p class="card-text">Sitio web de servicios desarrollado en equipo con Felipe Lagrava; implementé el módulo del Servicio 2.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="./actividades/actividad14-trabajo-colaborativo/index.html" class="btn btn-dark w-100">Abrir actividad</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p id="mensaje-vacio" class="text-center mt-4 d-none">No se encontraron actividades con ese criterio.</p>
+  </main>
+
+  <footer class="py-3 text-center">
+    <small>José Antonio Toledo Severiche · Estudiante 2 · Programación Web I · UNIVALLE</small>
+  </footer>
+
+  <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
 </body>
 </html>
