@@ -1,0 +1,40 @@
+[href]{
+    background-color: gold;
+    color: black;
+}
+#T1{
+    color: floralwhite;
+    background-color:darkgoldenrod;
+}
+.moto{
+    color: aliceblue;
+    background-color: fuchsia;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size:x-small;
+    font-style:oblique;
+    font: weight 10px;
+}
+#T2{
+    color:darkgray;
+    background-color: dimgrey;
+}
+.arma{
+    color: blueviolet;
+    background-color: color-mix(in srgb, color percentage, color percentage);
+    font-family:cursive;
+    font-size:larger;
+    font-style:initial;
+    font-weight: 800;
+}
+#T3{
+    color: honeydew;
+    background-color:deeppink;
+}
+.camion{
+    color:mediumpurple;
+    background-color: black;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:medium;
+    font-style:unset;
+    font-weight:500;
+}

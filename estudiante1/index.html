@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Lagrava - Portafolio</title>
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+  <nav class="navbar barra"><div class="container">
+    <a class="navbar-brand" href="../index.html">Programación Web I</a>
+    <a class="nav-link" href="../index.html">Volver al inicio</a>
+  </div></nav>
+  <header class="portada">
+    <div class="container">
+      <h1 class="display-6 fw-bold">Felipe Lagrava</h1>
+      <p class="mb-0">Mi recorrido en Programación Web I, desde HTML hasta JavaScript y GitHub.</p>
+    </div>
+  </header>
+  <main class="container py-4">
+    <div class="d-flex flex-wrap gap-2 mb-3">
+      <button class="btn btn-outline-primary boton-filtro active" data-filtro="todas">Todas</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u2">U2 HTML y CSS</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u3">U3 Semántica y Bootstrap</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u4">U4 JavaScript</button>
+      <button class="btn btn-outline-primary boton-filtro" data-filtro="u5">U5 Control de versiones</button>
+    </div>
+    <input id="buscador" type="search" class="form-control mb-4" placeholder="Buscar actividad por título">
+    <div id="contenedor-tarjetas" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <div class="col tarjeta-actividad" data-unidad="u2">
+      <div class="card h-100">
+        <img src="./actividades/actividad01-html-practica1/img/captura.png" class="card-img-top" alt="Captura de HTML práctica 1">
+        <div class="card-body">
+          <span class="badge badge-unidad">U2 HTML y CSS</span>
+          <h5 class="card-title mt-2">HTML práctica 1</h5>
+          <p class="card-text">Primera práctica de maquetación con las etiquetas básicas de HTML.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad01-html-practica1/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u2">
+      <div class="card h-100">
+                <div id="carrusel-auditoria" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="./actividades/actividad02-auditoria-html/img/captura.png" class="card-img-top" alt="Primera captura de Auditoría HTML">
+            </div>
+            <div class="carousel-item">
+              <img src="./actividades/actividad02-auditoria-html/img/captura2.png" class="card-img-top" alt="Segunda captura de Auditoría HTML">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carrusel-auditoria" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carrusel-auditoria" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+        <div class="card-body">
+          <span class="badge badge-unidad">U2 HTML y CSS</span>
+          <h5 class="card-title mt-2">Auditoría HTML</h5>
+          <p class="card-text">Revisión de una página HTML buscando y corrigiendo errores de estructura.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad02-auditoria-html/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u2">
+      <div class="card h-100">
+        <img src="./actividades/actividad03-css-externo/img/captura.png" class="card-img-top" alt="Captura de CSS con archivo externo y más reglas">
+        <div class="card-body">
+          <span class="badge badge-unidad">U2 HTML y CSS</span>
+          <h5 class="card-title mt-2">CSS con archivo externo y más reglas</h5>
+          <p class="card-text">Estilos en un archivo CSS externo y uso de más reglas de selección.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad03-css-externo/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u2">
+      <div class="card h-100">
+        <img src="./actividades/actividad04-forms/img/captura.png" class="card-img-top" alt="Captura de Práctica de formularios">
+        <div class="card-body">
+          <span class="badge badge-unidad">U2 HTML y CSS</span>
+          <h5 class="card-title mt-2">Práctica de formularios</h5>
+          <p class="card-text">Formulario HTML con distintos tipos de campos.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad04-forms/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u3">
+      <div class="card h-100">
+        <img src="./actividades/actividad05-etiquetas-semanticas/img/captura.png" class="card-img-top" alt="Captura de Etiquetas semánticas">
+        <div class="card-body">
+          <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+          <h5 class="card-title mt-2">Etiquetas semánticas</h5>
+          <p class="card-text">Página armada con header, nav, main, section y footer.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad05-etiquetas-semanticas/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u3">
+      <div class="card h-100">
+        <img src="./actividades/actividad06-bootstrap1/img/captura.png" class="card-img-top" alt="Captura de Bootstrap 1">
+        <div class="card-body">
+          <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+          <h5 class="card-title mt-2">Bootstrap 1</h5>
+          <p class="card-text">Primera práctica con Bootstrap y su sistema de columnas.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad06-bootstrap1/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u3">
+      <div class="card h-100">
+        <img src="./actividades/actividad07-bootstrap-examples/img/captura.png" class="card-img-top" alt="Captura de Bootstrap examples">
+        <div class="card-body">
+          <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+          <h5 class="card-title mt-2">Bootstrap examples</h5>
+          <p class="card-text">Ejemplos de componentes de Bootstrap.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad07-bootstrap-examples/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u3">
+      <div class="card h-100">
+        <img src="./actividades/actividad08-bootstrap-local/img/captura.png" class="card-img-top" alt="Captura de Bootstrap en local">
+        <div class="card-body">
+          <span class="badge badge-unidad">U3 Semántica y Bootstrap</span>
+          <h5 class="card-title mt-2">Bootstrap en local</h5>
+          <p class="card-text">Uso de Bootstrap descargado en el proyecto, sin CDN.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad08-bootstrap-local/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u4">
+      <div class="card h-100">
+        <img src="./actividades/actividad09-mas-selectores/img/captura.png" class="card-img-top" alt="Captura de Más selectores">
+        <div class="card-body">
+          <span class="badge badge-unidad">U4 JavaScript</span>
+          <h5 class="card-title mt-2">Más selectores</h5>
+          <p class="card-text">Práctica con selectores CSS más avanzados.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad09-mas-selectores/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u4">
+      <div class="card h-100">
+        <img src="./actividades/actividad10-manipulando-dom/img/captura.png" class="card-img-top" alt="Captura de Manipulando el DOM">
+        <div class="card-body">
+          <span class="badge badge-unidad">U4 JavaScript</span><span class="badge bg-primary ms-1">Trabajo en pareja</span>
+          <h5 class="card-title mt-2">Manipulando el DOM</h5>
+          <p class="card-text">Cambio de elementos de la página con JavaScript. Hecho en pareja con José Antonio.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad10-manipulando-dom/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u5">
+      <div class="card h-100">
+        <img src="./actividades/actividad11-repositorio-github/img/captura.png" class="card-img-top" alt="Captura de Repositorio en GitHub">
+        <div class="card-body">
+          <span class="badge badge-unidad">U5 Control de versiones</span>
+          <h5 class="card-title mt-2">Repositorio en GitHub</h5>
+          <p class="card-text">Creación de un repositorio y subida de archivos a GitHub.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad11-repositorio-github/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u5">
+      <div class="card h-100">
+        <img src="./actividades/actividad12-control-versiones/img/captura.png" class="card-img-top" alt="Captura de Sistemas de control de versiones">
+        <div class="card-body">
+          <span class="badge badge-unidad">U5 Control de versiones</span>
+          <h5 class="card-title mt-2">Sistemas de control de versiones</h5>
+          <p class="card-text">Trabajo con commits y ramas usando Git.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad12-control-versiones/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u5">
+      <div class="card h-100">
+        <img src="./actividades/actividad13-netacad-final/img/captura.png" class="card-img-top" alt="Captura de Netacad final">
+        <div class="card-body">
+          <span class="badge badge-unidad">U5 Control de versiones</span>
+          <h5 class="card-title mt-2">Netacad final</h5>
+          <p class="card-text">Evidencia del curso final de Netacad.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad13-netacad-final/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col tarjeta-actividad" data-unidad="u5">
+      <div class="card h-100">
+        <img src="./actividades/actividad14-trabajo-colaborativo/img/captura.png" class="card-img-top" alt="Captura de Trabajo colaborativo">
+        <div class="card-body">
+          <span class="badge badge-unidad">U5 Control de versiones</span><span class="badge bg-primary ms-1">Trabajo en pareja</span>
+          <h5 class="card-title mt-2">Trabajo colaborativo</h5>
+          <p class="card-text">Sitio web de servicios hecho en pareja con José Antonio: yo hice la página principal y el servicio 1.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="./actividades/actividad14-trabajo-colaborativo/index.html" class="btn btn-primary">Vista previa</a>
+        </div>
+      </div>
+    </div>
+    </div>
+    <p id="mensaje-vacio" class="text-center mt-4 d-none">No hay actividades que coincidan con la búsqueda.</p>
+  </main>
+  <footer class="py-3 text-center"><small>Felipe Lagrava, Programación Web I, UNIVALLE</small></footer>
+  <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
