@@ -1,0 +1,16 @@
+/* estilos compartidos del portafolio */
+:root { --azul-oscuro: #0b3d91; --azul: #1a5fd0; --azul-claro: #e8f0fe; }
+body { font-family: Arial, Helvetica, sans-serif; background: #f6f9ff; color: #1b2a41; }
+.barra { background: var(--azul-oscuro); }
+.barra .navbar-brand, .barra .nav-link { color: #fff; }
+.portada { background: linear-gradient(135deg, var(--azul-oscuro), var(--azul)); color: #fff; padding: 4rem 0; }
+.portada p { max-width: 65ch; }
+.btn-primary { background: var(--azul); border-color: var(--azul); }
+.btn-primary:hover { background: var(--azul-oscuro); border-color: var(--azul-oscuro); }
+.btn-outline-primary { color: var(--azul); border-color: var(--azul); }
+.btn-outline-primary.active, .btn-outline-primary:hover { background: var(--azul); border-color: var(--azul); color: #fff; }
+.card { border: 1px solid #cfdcf5; }
+.card-img-top { height: 180px; object-fit: cover; background: var(--azul-claro); }
+.tarjeta-integrante { border-top: 6px solid var(--azul); }
+.badge-unidad { background: var(--azul-claro); color: var(--azul-oscuro); }
+footer { background: var(--azul-oscuro); color: #fff; }
