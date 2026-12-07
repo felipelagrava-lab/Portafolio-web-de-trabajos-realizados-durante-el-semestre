@@ -1,0 +1,15 @@
+h2{
+    color:blueviolet;
+    background-color: rgb(99, 184, 184);
+}
+#parrafo1{
+    color: rgb(85, 153, 85);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:larger; /*Tamaño de texto*/
+    font-style: italic; /*Cursiva*/
+    font-weight: bold; /*negrita*/
+}
+spam{
+    color: rgb(221, 203, 203);
+    background-color: rgb(146, 21, 136);
+}
