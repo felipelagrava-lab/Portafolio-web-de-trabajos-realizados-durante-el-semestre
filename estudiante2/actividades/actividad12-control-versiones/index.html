@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistemas de Control de Versiones - José Antonio Toledo</title>
+  <link rel="stylesheet" href="../../../assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../assets/css/estilos.css">
+</head>
+<body>
+  <nav class="navbar barra">
+    <div class="container">
+      <a class="navbar-brand" href="../../index.html">← Volver a mi portafolio</a>
+      <span class="text-white small">José Antonio Toledo Severiche</span>
+    </div>
+  </nav>
+  <header class="portada">
+    <div class="container">
+      <span class="badge bg-light text-dark mb-2">Unidad 5 · Control de versiones</span>
+      <h1 class="display-6 fw-bold">Sistemas de Control de Versiones</h1>
+    </div>
+  </header>
+  <main class="container py-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h2 class="h4">Flujo de Trabajo con Ramas (Feature Branches)</h2>
+          <p>Aislamiento de desarrollo mediante ramas dedicadas (<code>feat/estudiante2</code>) para mantener limpia la rama principal <code>main</code> antes de integrar cambios.</p>
+          <table class="table table-bordered mt-3">
+            <thead class="table-light"><tr><th>Comando</th><th>Función</th></tr></thead>
+            <tbody>
+              <tr><td><code>git checkout -b feat/estudiante2</code></td><td>Crea y cambia a la rama de trabajo</td></tr>
+              <tr><td><code>git status</code></td><td>Verifica archivos modificados y pendientes</td></tr>
+              <tr><td><code>git log --oneline</code></td><td>Inspecciona el historial de commits por unidad</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+  </main>
+  <footer class="py-3 text-center">
+    <small>José Antonio Toledo Severiche · Estudiante 2 · Programación Web I · UNIVALLE</small>
+  </footer>
+  <script src="../../../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
